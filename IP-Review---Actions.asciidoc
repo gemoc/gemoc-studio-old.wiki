@@ -5,8 +5,9 @@ List here the proposed actions in order to help IP review
 Third party dependencies
 
 - jaxen 1.1.6 - Apache-Like (used in org.gemoc.xdsmlframework.ide.ui) 
-- jdom 2.0.5 - Apache-Like (used in org.gemoc.xdsmlframework.ide.ui) 
-- Xerces 2.11 - Apache 2.0 (used in org.gemoc.xdsmlframework.ide.ui) 
+- jdom 2.0.6 - Apache-Like (used in org.gemoc.xdsmlframework.ide.ui) 
+
+- groovy ?? using update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.6/
 
 
 - Melange 0.2.0 EPL 1.0
